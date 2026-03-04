@@ -1,0 +1,2 @@
+artifacts/models/*.pt filter=lfs diff=lfs merge=lfs -text
+artifacts/checkpoints/*.pt filter=lfs diff=lfs merge=lfs -text
